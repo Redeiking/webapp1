@@ -1,0 +1,95 @@
+{
+  "format": "torso-limbs-backup",
+  "version": 1,
+  "exportedAt": "2026-12-09T11:35:32.634Z",
+  "data": {
+    "schemaVersion": 4,
+    "selectedWeek": 1,
+    "currentFrequency": 3,
+    "weeklyFrequency": {
+      "1": 3,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 3,
+      "6": 3,
+      "7": 3,
+      "8": 3,
+      "9": 3,
+      "10": 3,
+      "11": 3,
+      "12": 3
+    },
+    "selectedDays": {
+      "1": 2
+    },
+    "completed": {
+      "1": {
+        "1": true
+      }
+    },
+    "workouts": {
+      "1": {
+        "torso": {
+          "shoulder-press": {
+            "sets": {},
+            "notes": ""
+          },
+          "lateral-raises": {
+            "sets": {},
+            "notes": ""
+          },
+          "chest-fly-machine": {
+            "sets": {},
+            "notes": ""
+          },
+          "lat-pulldown": {
+            "sets": {},
+            "notes": ""
+          },
+          "smith-incline-press": {
+            "sets": {},
+            "notes": ""
+          },
+          "close-grip-supinated-row": {
+            "sets": {},
+            "notes": ""
+          },
+          "high-row-machine": {
+            "sets": {},
+            "notes": ""
+          }
+        },
+        "limbs": {
+          "vulken-pushdown": {
+            "sets": {},
+            "notes": ""
+          },
+          "cable-curl": {
+            "sets": {},
+            "notes": ""
+          },
+          "squat": {
+            "sets": {},
+            "notes": ""
+          },
+          "leg-extension": {
+            "sets": {},
+            "notes": ""
+          },
+          "romanian-deadlift": {
+            "sets": {},
+            "notes": ""
+          }
+        }
+      }
+    },
+    "sessionNotes": {
+      "1": {
+        "torso": "sensazioni test",
+        "limbs": ""
+      }
+    },
+    "legacyData": null
+  }
+}

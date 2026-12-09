@@ -1,0 +1,19 @@
+{
+  "id": "./index.html",
+  "name": "Allenamento Torso & Limbs",
+  "short_name": "Torso & Limbs",
+  "description": "Diario di allenamento con carichi, note e timer di recupero.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#181414",
+  "theme_color": "#ED6A5E",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

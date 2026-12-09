@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#181414">
+  <meta name="description" content="Diario di allenamento Torso e Limbs, salvato localmente.">
+  <title>Allenamento — Torso &amp; Limbs</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="page-header">
+      <p class="eyebrow">Diario di allenamento</p>
+      <h1>Torso <span aria-hidden="true">&amp;</span> Limbs</h1>
+      <p class="subtitle">Progressi e carichi salvati automaticamente su questo dispositivo.</p>
+    </header>
+
+    <section class="planning-card" aria-label="Pianificazione allenamenti">
+      <div class="planning-heading">
+        <h2>Allenamenti a settimana</h2>
+        <span class="planning-caption">Preferenza per <span id="week-caption">S1</span></span>
+      </div>
+      <div class="frequency-options" role="group" aria-label="Allenamenti a settimana">
+        <button class="frequency-button" type="button" data-frequency="2">2 <span>a settimana</span></button>
+        <button class="frequency-button" type="button" data-frequency="3">3 <span>a settimana</span></button>
+        <button class="frequency-button" type="button" data-frequency="4">4 <span>a settimana</span></button>
+      </div>
+
+      <div class="week-heading">
+        <h2>Settimana</h2>
+        <span class="planning-caption">12 settimane</span>
+      </div>
+      <div class="week-options" role="group" aria-label="Seleziona settimana"></div>
+      <div class="schedule">
+        <div class="schedule-heading">
+          <h2>Rotazione della settimana</h2>
+          <p id="next-workout" class="next-workout"></p>
+        </div>
+        <div class="schedule-list" id="schedule-list" aria-label="Sessioni previste"></div>
+      </div>
+    </section>
+
+    <section class="session-bar" aria-label="Sessione selezionata">
+      <div>
+        <p class="session-context" id="session-context"></p>
+        <h2 id="session-title"></h2>
+      </div>
+    </section>
+
+    <section class="exercise-list" id="exercise-panel" aria-labelledby="session-title"></section>
+    <section class="session-end" id="session-end"></section>
+
+    <section class="data-tools" aria-labelledby="data-tools-title">
+      <h2 id="data-tools-title">Dati e installazione</h2>
+      <div class="data-actions">
+        <button class="data-button" id="export-backup" type="button">Esporta backup</button>
+        <button class="data-button" id="import-backup" type="button">Importa backup</button>
+        <button class="data-button data-button-danger" id="reset-data" type="button">Azzera tutto</button>
+        <button class="data-button data-button-install" id="install-app" type="button">Installa come app sul tuo dispositivo</button>
+      </div>
+      <input id="backup-file" type="file" accept=".json,application/json" aria-label="Seleziona file backup JSON" hidden>
+    </section>
+
+    <p class="status" id="save-status" role="status" aria-live="polite"></p>
+    <p class="footer">I dati rimangono nel localStorage del browser.</p>
+  </main>
+  <aside class="timer-bar" id="timer-bar" aria-label="Timer recupero" aria-live="polite" hidden>
+    <div class="timer-bar-inner">
+      <span class="timer-countdown" id="timer-countdown">3:00</span>
+      <div class="timer-bar-copy">
+        <strong id="timer-exercise"></strong>
+        <span>recupero · riparti quando arriva a zero</span>
+      </div>
+      <div class="timer-bar-actions">
+        <button class="timer-bar-button" id="timer-add" type="button">+30s</button>
+        <button class="timer-bar-button timer-close" id="timer-close" type="button">Chiudi</button>
+      </div>
+    </div>
+  </aside>
+  <dialog class="install-dialog" id="install-dialog" aria-labelledby="install-dialog-title">
+    <div class="dialog-card">
+      <h2 id="install-dialog-title">Installa l'app</h2>
+      <p>Su iPhone/iPad: tocca <strong>Condividi → Aggiungi alla schermata Home</strong>.</p>
+      <p>Su Android/Chrome: apri il menu <strong>⋮ → Installa app</strong>.</p>
+      <p>Su computer: usa l'icona Installa nella barra degli indirizzi, se disponibile.</p>
+      <button class="data-button" id="close-install-dialog" type="button">Chiudi</button>
+    </div>
+  </dialog>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
